@@ -18,10 +18,10 @@ name = "赵毅"
 
 [[lecturers.items.reviews]]
 content = """
-授课风格：太爱拓展了……他的拓展真的听不懂，听的时候注意下讲的在不在大纲里，但是拓展非常有用，特别是在炼丹的同学一定要听。讲的非常快，会抽问。
+授课风格：太爱拓展了……他的拓展真的听不懂，听的时候注意下讲的在不在大纲里，但是拓展非常有用，特别是在炼丹的同学一定要听。讲的非常快，会抽问
 听课建议：课前需要预习，不然跟不上，最后的习题课值得一听，一定要带书！！！纸质版的！！！
 """
-author = { name = "海边的星空", link = "", date = "2025-01" }
+author = { name = "海星", link = "", date = "2025-01" }
 
 [[lecturers.items]]
 name = "欧阳顺湘"
@@ -41,15 +41,12 @@ content = """
 author = { name = "wpj", link = "https://github.com/wpj9362/", date = "2026-01" }
 
 [[sections]]
-title = "教材与线上资源"
+title = "教材和参考书"
 
 [[sections.items]]
 content = """
-- **大学数学. 概率论与数理统计**（周永春、李朝艳、方茹、田波平、王勇 / 高等教育出版社 / 第 3 版 / textbook）
-- **概率论与数理统计**（盛骤、谢式千、潘承毅 / 高等教育出版社 / 第 5 版 / textbook）
-- [《概率论与数理统计》教学视频全集（宋浩）](https://www.bilibili.com/video/BV1ot411y7mU?from=search&seid=18266417361128047917)：上课没听懂看一下宋老师的就可以了，复习也可以看，亲身体验帮助很大。
-- [概率论课程论文 LaTeX 模板](https://github.com/IcyDesert/probability-essay-template)：如果你厌恶 Word 的糟糕透顶的公式编辑，而喜欢用 LaTeX 写论文，可以看看这个模板仓库。
-- [概率论课程论文 Typst 模板](https://github.com/capoo-fan/probability-typst-template)：如果你厌恶 LaTeX 的编译速度慢和错误信息难懂，而喜欢用 Typst 写论文，可以看看这个模板仓库。
+- 大学数学. 概率论与数理统计 / 周永春、李朝艳、方茹、田波平、王勇编–3 版.–北京：高等教育出版社，2020.7，ISBN：978-7-04-053647-8
+- 概率论与数理统计 / 盛骤、谢式千、潘承毅编–5 版.–北京：高等教育出版社，2020.11，ISBN：978-7-04-051548-0
 """
 
 [[sections]]
@@ -60,13 +57,12 @@ content = """
 每年题型略有变化，23 级 24 秋的考试题型为为 5 题选择题 + 5 题填空题 + 7 题计算题，试卷满分 70 分。
 
 考试难度不大，大多是上课时讲过的例题的改编，24 秋的期末考卷更是出现了往年题原题。考试难点在于积分区域的确定和公式的记忆（反例是 24 秋第 13 题许多同学由于二重积分区域的错误而算出无穷大的概率），考前一定要重新理清全书的逻辑，牢记一些不太好记忆的内容。
-
-24 级 25 秋的考试延续了 24 秋的题型，难度也不大，且同样出现了原题。平时只要有认真练习，很容易考到一个理想的分数。"
 """
-author = [
-  { name = "Gaster", link = "https://github.com/WDGaster703/", date = "2025-01" },
-  { name = "wpj", link = "https://github.com/wpj9362/", date = "2026-01" },
-]
+author = { name = "Gaster", link = "https://github.com/WDGaster703/", date = "2025-01" }
+
+[[sections.items]]
+content = "24 级 25 秋的考试延续了 24 秋的题型，难度也不大，且同样出现了原题。平时只要有认真练习，很容易考到一个理想的分数。"
+author = { name = "wpj", link = "https://github.com/wpj9362/", date = "2026-01" }
 
 [[sections.items]]
 content = """
@@ -100,3 +96,11 @@ content = """
 小论文，评分方式存疑。有些助教打的高有些助教打的低，并不是根据期末成绩给分，所以不要写的太水，有点图片是更好的
 """
 author = { name = "AutoFriedRich", link = "https://github.com/AutoFriedRich/", date = "2024-07" }
+
+[[sections.items]]
+content = "如果你厌恶 Word 的糟糕透顶的公式编辑，而喜欢用 $\\LaTeX$ 写论文，可以看看这个 [模板仓库](https://github.com/IcyDesert/probability-essay-template)。"
+author = { name = "IcyDesert", link = "https://github.com/IcyDesert", date = "2025-03" }
+
+[[sections.items]]
+content = "如果你厌恶 $\\LaTeX$ 的编译速度慢和错误信息难懂，而喜欢用 `Typst` 写论文，可以看看这个 [模板仓库](https://github.com/capoo-fan/probability-typst-template)。"
+author = { name = "潜伏", link = "https://github.com/capoo-fan", date = "2025-11" }
